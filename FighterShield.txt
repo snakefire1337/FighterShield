@@ -1,2 +1,3 @@
 FigterShield
 Type=Ultimate User=salah StartDate=2026-11-20 Years=1 Months=0 Days=0 RoayleOn=1 Hwid=3>:6<==3>>3::68;3798377936==5526;28J2<F26J27;
+Type=Ultimate User=mando StartDate=2026-12-23 Years=1 Months=0 Days=0 RoayleOn=1 Hwid=3>:6<6==395376<36;65526;28J26K2I5285
